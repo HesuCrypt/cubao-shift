@@ -1,0 +1,7 @@
+{
+  "_help": "Published with each GitHub release. The game fetches this file from raw.githubusercontent.com and compares versionCode with the installed build. Bump versionCode above the previous release and point url at the new APK asset.",
+  "versionCode": 13,
+  "versionName": "1.12",
+  "url": "https://github.com/HesuCrypt/cubao-shift/releases/latest/download/app-release.apk",
+  "notes": "Story journal in the Career panel, voice-acted chapter openers, chapter-end branch choices, a skip-all-cutscenes toggle, and chapter rewards that unlock a livery, vehicles and upgrades."
+}
